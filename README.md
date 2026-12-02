@@ -100,13 +100,6 @@ Read the results of the latest call with:
 print(answer[-1][4])   # final value (ansr)
 ```
 
-> **[answer[-1][0]  Rmp part 1
-      answer[-1][1]  Rmp part 2
-      answer[-1][2]  Rmp
-      answer[-1][3]  Rdsg
-      answer[-1][5]  Rak
-      answer[-1][6]  Rak/k]**
-
 ### Step 4: Label the result
 
 Right after each `process_result(...)` call:
