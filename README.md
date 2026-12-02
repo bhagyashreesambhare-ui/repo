@@ -90,8 +90,8 @@ process_result(Rvl, Rtl, Rva, k, df, row, x, Rdpd, Cpd, Rak)
 | `Rva` | validation accuracy | Yes |
 | `k` | number of most recent values(epochs) used in the calculation | Yes |
 | `df`, `row`, `x` | DataFrame and current row, if you read your data from a CSV file | Optional |
-| `Rdpd` | Vectors of size t | Optional |
-| `Cpd` | Vectors of size t | Optional |
+| `Rdpd` | Reviewer Dataset Probability Distribution | Optional |
+| `Cpd` | Content Probability Distribution  | Optional |
 | `Rak` | Area Between Loss Curves | Optional |
 
 Read the results of the latest call with:
